@@ -193,6 +193,7 @@
                 ? unicodePieces[squareObj.color][squareObj.type]
                 : ""}
               {@const isValidMove = validMoves.some((m) => m.to === sqId)}
+
               <div
                 class="square {(r + c) % 2 === 0 ? 'light' : 'dark'}"
                 class:selected={selectedSquare === sqId}

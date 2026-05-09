@@ -142,7 +142,7 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 8px;
+    gap: 6px;
   }
   :global(.layout-utama) {
     display: flex;
